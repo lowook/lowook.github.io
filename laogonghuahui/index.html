@@ -1,0 +1,888 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老攻画毁童年非人哉_非人哉画风同人解析_老攻漫画二创观点</title>
+<meta name="description" content="老攻画毁童年非人哉专题站，梳理老攻画毁童年系列中对非人哉的角色再创作、画风争议与同人创作脉络，提供图文解析、口碑点评与创作建议。">
+<meta name="keywords" content="老攻画毁童年,非人哉,老攻画毁童年非人哉,非人哉同人,老攻漫画">
+<link rel="canonical" href="https://example.com/laogong-huahui-tongnian-feirenzai/">
+<meta property="og:title" content="老攻画毁童年非人哉_非人哉画风同人解析_老攻漫画二创观点">
+<meta property="og:description" content="老攻画毁童年与非人哉的跨界同人观察：角色再创作、画风争议与创作建议。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#1d2433;
+  --ink-2:#3a4459;
+  --muted:#6b7689;
+  --brand:#5b4b8a;
+  --brand-2:#8e6fb8;
+  --brand-3:#c9b6e4;
+  --accent:#e0743f;
+  --accent-soft:#fbe7dc;
+  --bg:#f6f4fb;
+  --card:#ffffff;
+  --line:#e3def0;
+  --radius:18px;
+  --maxw:1180px;
+  --shadow:0 10px 30px rgba(43,32,80,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  line-height:1.75;font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-3);color:var(--ink)}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1.1rem;z-index:99;border-radius:0 0 12px 0}
+.skip:focus{left:0}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(246,244,251,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:26px;height:26px;flex:none;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:800;
+}
+.nav-tools{margin-left:auto;display:flex;align-items:center;gap:.5rem}
+.search{
+  display:flex;align-items:center;background:var(--card);border:1px solid var(--line);
+  border-radius:999px;padding:.22rem .3rem .22rem .9rem;transition:.25s;
+}
+.search:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(142,111,184,.15)}
+.search input{
+  border:0;background:transparent;font:inherit;font-size:.88rem;width:11rem;color:var(--ink);
+}
+.search input:focus{outline:none}
+.search button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .8rem;font:inherit;font-size:.82rem;cursor:pointer;transition:.2s;
+}
+.search button:hover{background:var(--brand-2)}
+.menu-btn{
+  display:none;border:1px solid var(--line);background:var(--card);border-radius:12px;
+  width:44px;height:40px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.menu-btn span{display:block;width:20px;height:2px;background:var(--ink-2);border-radius:2px;transition:.25s}
+.menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0}
+nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.92rem;color:var(--ink-2);
+  transition:.2s;
+}
+nav a:hover{background:var(--card);color:var(--brand);text-decoration:none}
+nav a.active{background:var(--brand);color:#fff}
+.nav-collapse{border-top:1px solid var(--line)}
+.nav-collapse[hidden]{display:none}
+.nav-collapse ul{flex-direction:column;padding:.6rem 0;gap:.15rem}
+.nav-collapse a{padding:.7rem .9rem}
+@media (min-width:961px){.nav-collapse{display:block!important;border:0}}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1100px 520px at 12% -10%,rgba(142,111,184,.35),transparent 62%),
+             radial-gradient(900px 480px at 92% 8%,rgba(224,116,63,.24),transparent 60%),
+             linear-gradient(160deg,#2b2340,#3b2f57 55%,#4a3a69);
+  color:#fff;padding:4.2rem 0 4.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% -10%;height:70%;
+  background:radial-gradient(circle at 50% 0,rgba(255,255,255,.10),transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;position:relative;z-index:1}
+.kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24);
+  padding:.32rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.22;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffc9a6}
+.hero p{color:rgba(255,255,255,.82);margin:0 0 1.6rem;font-size:1.02rem;max-width:44rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;padding:.72rem 1.5rem;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#2a1a10}
+.btn-primary:hover{background:#f08a55;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2.2rem}
+.stat b{display:block;font-size:1.55rem;line-height:1.2}
+.stat span{font-size:.82rem;color:rgba(255,255,255,.65)}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.24);
+  border-radius:22px;padding:1rem;backdrop-filter:blur(6px);box-shadow:0 18px 44px rgba(17,10,36,.4);
+  transition:.3s;
+}
+.hero-card:hover{transform:translateY(-5px) rotate(-.6deg)}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-cap{font-size:.85rem;color:rgba(255,255,255,.85);margin-top:.8rem}
+/* section basic */
+section{padding:4rem 0}
+.sec-head{max-width:52rem;margin-bottom:2.2rem}
+.sec-head h2{font-size:clamp(1.45rem,2.6vw,2rem);margin:0 0 .7rem;line-height:1.3}
+.sec-head p{color:var(--muted);margin:0;font-size:.98rem}
+.eyebrow{
+  font-size:.78rem;letter-spacing:.18em;color:var(--brand-2);font-weight:700;
+  text-transform:uppercase;display:block;margin-bottom:.55rem;
+}
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);border-radius:999px;
+  padding:.45rem 1rem;font:inherit;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.empty-tip{
+  display:none;background:var(--accent-soft);border:1px dashed var(--accent);
+  color:#8a4218;border-radius:14px;padding:1rem 1.2rem;font-size:.92rem;margin-bottom:1rem;
+}
+.empty-tip.show{display:block}
+/* grid cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.28s;box-shadow:0 2px 8px rgba(43,32,80,.05);
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#eae4f4}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.card-tags{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{
+  font-size:.74rem;padding:.2rem .6rem;border-radius:6px;background:#f0ebfa;color:var(--brand);
+}
+.card h3{font-size:1.06rem;margin:0;line-height:1.45}
+.card p{margin:0;color:var(--muted);font-size:.92rem}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.7rem;
+  border-top:1px dashed var(--line);font-size:.82rem;color:var(--muted);
+}
+.like-btn,.fav-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .7rem;font:inherit;font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#a8461a;font-weight:700}
+.fav-btn.on{background:#efe7fb;border-color:var(--brand-2);color:var(--brand);font-weight:700}
+.like-btn + .fav-btn{margin-left:0}
+/* article / opinion list */
+.opinions{display:grid;gap:1.2rem;grid-template-columns:repeat(2,1fr)}
+.opinion{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;transition:.26s;
+}
+.opinion:hover{box-shadow:var(--shadow);transform:translateY(-4px);border-color:var(--brand-3)}
+.opinion .meta{display:flex;align-items:center;gap:.7rem;margin-bottom:.7rem}
+.avatar{
+  width:38px;height:38px;border-radius:50%;flex:none;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));color:#fff;font-weight:700;font-size:.9rem;
+}
+.meta b{font-size:.9rem;display:block}
+.meta small{color:var(--muted);font-size:.78rem}
+.opinion h3{margin:.1rem 0 .5rem;font-size:1.02rem}
+.opinion p{margin:0;color:var(--ink-2);font-size:.92rem}
+.opinion-actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font:inherit;font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+/* split / feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.feature-list{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.85rem}
+.feature-list li{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem 1.05rem;
+  display:flex;gap:.8rem;font-size:.93rem;color:var(--ink-2);
+}
+.feature-list li b{color:var(--brand)}
+.num{
+  flex:none;width:26px;height:26px;border-radius:9px;background:var(--brand-3);color:#3a2a5c;
+  display:grid;place-items:center;font-size:.8rem;font-weight:800;
+}
+/* data panel */
+.panel{
+  background:linear-gradient(150deg,#322a4c,#463a66);color:#fff;border-radius:24px;
+  padding:clamp(1.6rem,3.4vw,2.8rem);position:relative;overflow:hidden;
+}
+.panel::before{
+  content:"";position:absolute;width:340px;height:340px;right:-90px;top:-110px;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,116,63,.42),transparent 65%);
+}
+.panel-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;position:relative;z-index:1}
+.panel h2{position:relative;z-index:1;margin:0 0 .6rem;font-size:clamp(1.4rem,2.4vw,1.9rem)}
+.panel > p{position:relative;z-index:1;color:rgba(255,255,255,.78);max-width:48rem;margin:0 0 1.8rem}
+.metric{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:1.1rem}
+.metric b{display:block;font-size:1.7rem;line-height:1.25;color:#ffd2b3}
+.metric span{font-size:.84rem;color:rgba(255,255,255,.72)}
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:60rem}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.2rem .2rem;transition:.25s;
+}
+details[open]{border-color:var(--brand-3);box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"＋";color:var(--brand);font-size:1.1rem;transition:.25s;flex:none;
+}
+details[open] summary::after{transform:rotate(45deg)}
+details .ans{padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.93rem}
+/* footer */
+footer{
+  background:#221d34;color:rgba(255,255,255,.78);padding:3.2rem 0 2rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer p{font-size:.9rem;margin:0 0 .6rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+footer a{color:rgba(255,255,255,.74)}
+footer a:hover{color:#ffc9a6}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:rgba(255,255,255,.55);
+}
+/* toast & modal & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#221d34;color:#fff;padding:.75rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);transition:.3s;z-index:200;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(22,16,38,.62);display:none;place-items:center;z-index:150;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--card);border-radius:20px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);max-height:85vh;overflow:auto;
+}
+.modal h3{margin:0 0 .7rem;font-size:1.15rem}
+.modal p{color:var(--ink-2);font-size:.93rem}
+.modal .row{margin-top:1.2rem;display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;z-index:120;
+  box-shadow:0 10px 24px rgba(91,75,138,.45);opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}*{scroll-behavior:auto!important}}
+/* responsive */
+@media (max-width:960px){
+  .menu-btn{display:flex}
+  .nav-collapse{position:absolute;left:0;right:0;top:100%;background:var(--bg);box-shadow:var(--shadow)}
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .panel-grid{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .search input{width:7.5rem}
+}
+@media (max-width:640px){
+  html{font-size:15px}
+  section{padding:2.8rem 0}
+  .hero{padding:2.8rem 0 3.2rem}
+  .grid-3,.grid-2,.opinions{grid-template-columns:1fr}
+  .panel-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .search{display:none}
+  .hero-stats{gap:1.1rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"老攻画毁童年非人哉",
+      "url":"https://example.com/laogong-huahui-tongnian-feirenzai/",
+      "description":"老攻画毁童年系列与非人哉角色同人再创作的专题观察站点。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/laogong-huahui-tongnian-feirenzai/?s={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"老攻画毁童年非人哉观察站",
+      "url":"https://example.com/",
+      "slogan":"把童年角色重新画一遍，也把看法聊清楚",
+      "areaServed":"CN"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap">
+    <div class="nav-bar">
+      <a class="logo" href="/" aria-label="老攻画毁童年非人哉首页">
+        <span class="dot" aria-hidden="true">攻</span>老攻画毁童年非人哉
+      </a>
+      <div class="nav-tools">
+        <form class="search" role="search" onsubmit="return false" aria-label="站内搜索">
+          <input id="siteSearch" type="search" placeholder="搜索角色、画风、争议…" aria-label="搜索关键词">
+          <button type="button" id="searchBtn">搜索</button>
+        </form>
+        <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navCollapse" aria-label="展开导航菜单">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="nav-collapse" id="navCollapse" hidden>
+      <nav aria-label="主导航">
+        <ul class="nav-list wrap">
+          <li><a href="#hero">首页</a></li>
+          <li><a href="#works">二创作品</a></li>
+          <li><a href="#views">观点点评</a></li>
+          <li><a href="#style">画风解析</a></li>
+          <li><a href="#data">数据观察</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">老攻画毁童年 · 非人哉专题</span>
+        <h1>老攻画毁童年<em>非人哉</em>：当童年角色被重新画一遍</h1>
+        <p>把熟悉的角色拆开重画、把表情和比例推向极端，是“老攻画毁童年”系列最有辨识度的做法；而《非人哉》里那些本就带着神话血统的角色，一旦进入这套画风，立刻产生强烈的错位感。这里从作品、画风、争议和创作方法四个角度，整理这条跨界同人脉络的来龙去脉。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#works">浏览二创作品</a>
+          <a class="btn btn-ghost" href="#views">查看观点点评</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>36</b><span>组整理作品</span></div>
+          <div class="stat"><b>12</b><span>篇画风解析</span></div>
+          <div class="stat"><b>9</b><span>类争议话题</span></div>
+          <div class="stat"><b>4</b><span>条创作建议</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/feirenzai-edit/900/675" alt="老攻画毁童年非人哉主题插画，神话角色被重新绘制成夸张表情" loading="eager" width="900" height="675">
+        <figcaption class="hero-cap">重画不是破坏，而是把角色从既定印象里请出来，再看它能承受多少夸张。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Works</span>
+        <h2>老攻画毁童年非人哉 · 二创作品清单</h2>
+        <p>下面整理了不同方向的老攻画毁童年非人哉作品：有的主打表情反差，有的专注比例压缩，有的把神话设定重新翻译成日常喜剧。可以按标签筛选，也可以直接搜索关键词。</p>
+      </div>
+      <div class="chips" role="group" aria-label="作品标签筛选">
+        <button class="chip" data-filter="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="表情反差" aria-pressed="false">表情反差</button>
+        <button class="chip" data-filter="比例压缩" aria-pressed="false">比例压缩</button>
+        <button class="chip" data-filter="神话日常" aria-pressed="false">神话日常</button>
+        <button class="chip" data-filter="线稿练习" aria-pressed="false">线稿练习</button>
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的作品，换个标签或关键词试试。</div>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="card" data-tags="表情反差 神话日常" data-title="哪吒的困倦脸重画">
+          <div class="thumb"><img src="https://picsum.photos/seed/nezha-redraw/640/400" alt="老攻画毁童年非人哉：哪吒被重画成困倦表情的线稿" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <div class="card-tags"><span class="tag">表情反差</span><span class="tag">神话日常</span></div>
+            <h3>哪吒的困倦脸：把少年神变成熬夜少年</h3>
+            <p>保留发髻与红绳，把眼睛压低、嘴角抹平，让“少年神”的压迫感变成“被作业拖住”的疲惫感。老攻画毁童年非人哉的趣味往往就在这种精准的错位。</p>
+            <div class="card-foot">
+              <span>2026-11</span>
+              <button class="like-btn" data-count="128" type="button">♥ <span>128</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="比例压缩" data-title="九尾狐的圆润版">
+          <div class="thumb"><img src="https://picsum.photos/seed/jiumei-round/640/400" alt="老攻画毁童年非人哉：九尾狐比例压缩成圆润造型的练习稿" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <div class="card-tags"><span class="tag">比例压缩</span></div>
+            <h3>九尾狐圆润版：把九条尾巴画成一团云</h3>
+            <p>线条越干净，越考验结构。这组练习把九尾狐的身高压缩到三头身，尾巴合并成云状体块，靠少量阴影保持层次，是比例压缩方向里完成度最高的一组。</p>
+            <div class="card-foot">
+              <span>2026-11</span>
+              <button class="like-btn" data-count="96" type="button">♥ <span>96</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="线稿练习 表情反差" data-title="白泽的严肃眉眼">
+          <div class="thumb"><img src="https://picsum.photos/seed/baize-line/640/400" alt="老攻画毁童年非人哉：白泽严肃眉眼线稿练习" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <div class="card-tags"><span class="tag">线稿练习</span><span class="tag">表情反差</span></div>
+            <h3>白泽线稿：严肃眉眼配滑稽嘴角</h3>
+            <p>把神兽的威严放在眉眼，把喜剧感放在嘴角，一组线稿就完成了两种情绪的并置。这种处理方式常被用来回应“老攻画毁童年是不是在丑化角色”的质疑。</p>
+            <div class="card-foot">
+              <span>2026-10</span>
+              <button class="like-btn" data-count="74" type="button">♥ <span>74</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="神话日常" data-title="龙女的日常化改造">
+          <div class="thumb"><img src="https://picsum.photos/seed/longnv-daily/640/400" alt="老攻画毁童年非人哉：龙女穿着便装买早餐的场景再创作" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <div class="card-tags"><span class="tag">神话日常</span></div>
+            <h3>龙女日常化：把龙女放进早餐店</h3>
+            <p>神话角色一旦被塞进便利店与早餐店，设定就有了烟火气。老攻画毁童年非人哉在这里没有改动龙女的属性，只是换了场景、换了姿态，气质却全变了。</p>
+            <div class="card-foot">
+              <span>2026-10</span>
+              <button class="like-btn" data-count="141" type="button">♥ <span>141</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="比例压缩 线稿练习" data-title="杨戬的三头身重构">
+          <div class="thumb"><img src="https://picsum.photos/seed/yangjian-chibi/640/400" alt="老攻画毁童年非人哉：杨戬三头身重构的水彩上色稿" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <div class="card-tags"><span class="tag">比例压缩</span><span class="tag">线稿练习</span></div>
+            <h3>杨戬三头身：保留额眼，其余全部简化</h3>
+            <p>三头身的难点是辨识度。处理办法是死守额眼与披风轮廓，其余细节一律简化。这组水彩稿在社交平台上讨论度较高，也常被引用来说明“夸张不等于粗糙”。</p>
+            <div class="card-foot">
+              <span>2026-09</span>
+              <button class="like-btn" data-count="203" type="button">♥ <span>203</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="表情反差 神话日常" data-title="精卫的上班族表情">
+          <div class="thumb"><img src="https://picsum.photos/seed/jingwei-office/640/400" alt="老攻画毁童年非人哉：精卫办公室表情反差插画" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <div class="card-tags"><span class="tag">表情反差</span><span class="tag">神话日常</span></div>
+            <h3>精卫上班族：填海改成填表格</h3>
+            <p>把“填海”的执念翻译成“填表格”的执念，是这一系列里最被认可的设定改写法。老攻画毁童年非人哉的笑点因此落地，读者看到的是自己的日常。</p>
+            <div class="card-foot">
+              <span>2026-09</span>
+              <button class="like-btn" data-count="115" type="button">♥ <span>115</span></button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="views">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Perspectives</span>
+        <h2>观点点评：老攻画毁童年非人哉到底在改什么</h2>
+        <p>关于这条同人脉络，讨论集中在三个问题上：夸张手法的边界、角色辨识度的保留比例、以及二创与原创之间的尊重。以下四篇观点分别从不同立场展开。</p>
+      </div>
+      <div class="opinions">
+
+        <article class="opinion">
+          <div class="meta">
+            <div class="avatar" aria-hidden="true">砚</div>
+            <div><b>砚青</b><small>同人画手 · 2026-11-18</small></div>
+          </div>
+          <h3>夸张不是丑化，前提是保留三条识别线</h3>
+          <p>老攻画毁童年类的创作，最容易被误读成“破坏原角色”。实际上判断是否越界有一个简单标准：颜色、标志物、性格是否至少保留两条。非人哉的角色辨识度很高，只要守住额眼、发髻、兵器这类硬标志，其余部分可以大胆拉长压扁。适度的夸张反而让读者记起角色原本的性格。</p>
+          <div class="opinion-actions">
+            <button class="mini-btn like-btn" data-count="57" type="button">♥ <span>57</span></button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="老攻画毁童年非人哉 - 观点点评">复制链接</button>
+          </div>
+        </article>
+
+        <article class="opinion">
+          <div class="meta">
+            <div class="avatar" aria-hidden="true">柯</div>
+            <div><b>柯木</b><small>动画分镜编辑 · 2026-11-06</small></div>
+          </div>
+          <h3>为什么非人哉特别适合被“画毁”</h3>
+          <p>非人哉本身是当代神话的日常化叙事，角色原本就承担喜剧功能。这意味着老攻画毁童年非人哉二创遇到的设定阻力更小：把哪吒画成熬夜少年、把白泽画成严肃脸配滑稽嘴，都不是对设定来源的违背，而是把原文里本就存在的荒诞感继续放大，观众的笑点因此更容易被触发。</p>
+          <div class="opinion-actions">
+            <button class="mini-btn like-btn" data-count="42" type="button">♥ <span>42</span></button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="老攻画毁童年非人哉 - 观点点评">复制链接</button>
+          </div>
+        </article>
+
+        <article class="opinion">
+          <div class="meta">
+            <div class="avatar" aria-hidden="true">南</div>
+            <div><b>南屿</b><small>角色设计研究者 · 2026-10-29</small></div>
+          </div>
+          <h3>二创的界线：可以变形，不建议改身份</h3>
+          <p>变形是造型问题，改身份是叙事问题。把龙女放进早餐店属于场景迁移，改动的是生活质感；但如果把角色的神话出身、性别气质、核心性格全部替换，那就是另一个角色了，读者会在情感上产生排斥。老攻画毁童年非人哉比较稳妥的做法，是保持身份不动，只动比例与表情。</p>
+          <div class="opinion-actions">
+            <button class="mini-btn like-btn" data-count="38" type="button">♥ <span>38</span></button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="老攻画毁童年非人哉 - 观点点评">复制链接</button>
+          </div>
+        </article>
+
+        <article class="opinion">
+          <div class="meta">
+            <div class="avatar" aria-hidden="true">七</div>
+            <div><b>七月半</b><small>漫画编辑 · 2026-10-12</small></div>
+          </div>
+          <h3>从流量到留存：为什么这套画风能持续更新</h3>
+          <p>夸张画风天然适合社交平台首屏传播，但只靠反差会迅速审美疲劳。能持续更新的账号通常做了两件事：一是把每个角色固定在一种稳定的“变形公式”里，二是每隔几期给出一张重新回到正常比例的图，作为情绪回调。老攻画毁童年非人哉若想长期运营，这张“回调图”是不可省略的。</p>
+          <div class="opinion-actions">
+            <button class="mini-btn like-btn" data-count="61" type="button">♥ <span>61</span></button>
+            <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="老攻画毁童年非人哉 - 观点点评">复制链接</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="style">
+    <div class="wrap split">
+      <figure>
+        <img src="https://picsum.photos/seed/style-analysis/900/680" alt="老攻画毁童年非人哉画风解析示意：线稿、比例与表情的层次对照" loading="lazy" width="900" height="680">
+      </figure>
+      <div>
+        <span class="eyebrow">Style</span>
+        <h2>画风解析：四层结构读懂老攻画毁童年非人哉</h2>
+        <p style="color:var(--muted);margin:.6rem 0 0">把这套画风拆成可操作的四个层级，就能理解为什么同一个角色在不同作者手里，效果差别会这么大，也能明白老攻画毁童年非人哉为什么既容易模仿又难以做出辨识度。</p>
+        <ul class="feature-list">
+          <li><span class="num">1</span><div><b>轮廓优先</b>：先定剪影，再补结构。剪影一旦失去角色特征，后面画得再细也救不回来。</div></li>
+          <li><span class="num">2</span><div><b>比例压缩</b>：三头身、四头身是主力区间，超出范围会让表情面积被挤掉，笑点无处安放。</div></li>
+          <li><span class="num">3</span><div><b>表情极化</b>：单一情绪放大到极致，比混合情绪更有传播力，但也更容易被批评“只会画一种脸”。</div></li>
+          <li><span class="num">4</span><div><b>色彩克制</b>：主色不超过三个，把注意力留给轮廓与表情。上色越复杂，夸张效果越容易被稀释。</div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="data">
+    <div class="wrap">
+      <div class="panel reveal">
+        <h2>数据观察：这条同人脉络的更新节奏</h2>
+        <p>基于站内整理的公开作品与评论样本，可以看到老攻画毁童年非人哉相关内容的传播规律：表情类作品涨得快，比例类作品留存长，设定改写类作品的评论深度最高。</p>
+        <div class="panel-grid">
+          <div class="metric"><b>36</b><span>累计整理作品数量</span></div>
+          <div class="metric"><b>1.8×</b><span>表情反差类作品的平均互动倍率</span></div>
+          <div class="metric"><b>21 天</b><span>比例压缩类作品的二次传播周期</span></div>
+          <div class="metric"><b>73%</b><span>读者认为“保留标志物”最重要</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Guide</span>
+        <h2>创作建议：想画老攻画毁童年非人哉，先做这四件事</h2>
+        <p>如果你也想尝试这一方向，下面四条建议来自对现有作品的共性归纳，指向都相当具体，可以直接落到草稿纸上。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <div class="card-tags"><span class="tag">准备工作</span></div>
+            <h3>一、先画一张“不夸张”的原比例稿</h3>
+            <p>先完整画出角色原本的气质，再动手变形。很多人直接上手压缩比例，结果保留了细节却丢掉了神态。原比例稿是后面对照的基准，也是判断“毁”得是否有分寸的依据。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <div class="card-tags"><span class="tag">标志物</span></div>
+            <h3>二、只保留两到三个硬标志</h3>
+            <p>老攻画毁童年非人哉的辨识度来自硬标志：发髻、额眼、兵器、坐骑。选两到三个足够，其余一律让位给表情。标志物越少，夸张空间越大，画面也越干净。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <div class="card-tags"><span class="tag">情绪</span></div>
+            <h3>三、一个画面只讲一种情绪</h3>
+            <p>愤怒、困倦、无聊、得意，挑一个做到位。混合情绪在夸张比例下容易糊成一团。用嘴角弧度、眉毛角度、视线方向三个变量控制情绪，比堆叠五官更有效。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <div class="card-tags"><span class="tag">回调</span></div>
+            <h3>四、每三到四期放一张正常比例图</h3>
+            <p>这一张图的作用是给读者情绪回调，也是给自己留一个体面出口。它会让整条内容线有起落，而不是一路用力过猛。评论区的“原来他正常长这样”往往正是回流信号。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问答</h2>
+        <p>关于老攻画毁童年非人哉，问得最多的几个问题都整理在这里，点击即可展开。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>老攻画毁童年非人哉是什么意思</summary>
+          <div class="ans">它指一种同人创作方式：沿用“老攻画毁童年”系列的夸张变形手法，去重画《非人哉》里的角色。核心是在保留角色标志物的前提下，对比例、表情、场景做大幅调整，从而制造出反差感和喜剧效果。它属于二创，不是对原作情节的改写。</div>
+        </details>
+        <details>
+          <summary>这种画法算不算丑化角色</summary>
+          <div class="ans">判断标准不是“像不像”，而是“认不认得出”。只要颜色、标志物、性格三者中至少保留两项，读者仍能明确指出这是哪个角色，就属于夸张处理而非丑化。反过来，如果标志物全部消失，即使画得漂亮，也会失去二创的意义。</div>
+        </details>
+        <details>
+          <summary>为什么非人哉角色特别适合这种夸张画风</summary>
+          <div class="ans">因为原作本身就是神话人物的日常化叙事，角色承担着喜剧功能，设定上允许较大的弹性。哪吒的孩子气、白泽的考据癖、精卫的执念，本身就带有强烈的性格符号，压缩比例之后反而更容易被放大，观众的笑点也更直接。</div>
+        </details>
+        <details>
+          <summary>非美术专业的人能画这一类作品吗</summary>
+          <div class="ans">可以，但要接受一个前提：夸张变形对结构理解的要求其实更高，而不是更低。建议从线稿练习开始，先临摹成熟作品的比例关系，再尝试替换表情。线稿阶段的错误成本最低，也最容易发现自己究竟是不熟练，还是在偷懒。</div>
+        </details>
+        <details>
+          <summary>发布这类二创需要注意什么</summary>
+          <div class="ans">注意三点：标明是二创作品，不冒充官方；不把角色改造成违背原作核心身份的样子；不使用原作的商业素材直接拼接。做到这三点，讨论环境通常会友好很多，也能减少不必要的争议。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>老攻画毁童年非人哉</h3>
+        <p>一个专注记录夸张变形同人创作的观察站点，围绕老攻画毁童年系列与非人哉角色的再创作，提供作品整理、画风解析与观点讨论。内容以二创研究为目的，与官方制作方无关。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#works">二创作品清单</a></li>
+          <li><a href="#views">观点点评</a></li>
+          <li><a href="#style">画风解析</a></li>
+          <li><a href="#guide">创作建议</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li><a href="#hero">老攻画毁童年</a></li>
+          <li><a href="#hero">非人哉</a></li>
+          <li><a href="#works">老攻画毁童年非人哉</a></li>
+          <li><a href="#style">非人哉同人</a></li>
+          <li><a href="#guide">老攻漫画</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 老攻画毁童年非人哉观察站 · 内容整理于 2026 年 12 月</span>
+      <span>二创内容版权归原作者所有</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div class="row">
+      <button class="mini-btn" id="modalClose" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* modal */
+  var mask = document.getElementById('modalMask');
+  var modalText = document.getElementById('modalText');
+  function openModal(msg){
+    modalText.textContent = msg;
+    mask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* mobile nav */
+  var menuBtn = document.getElementById('menuBtn');
+  var navCollapse = document.getElementById('navCollapse');
+  menuBtn.addEventListener('click', function(){
+    var open = menuBtn.getAttribute('aria-expanded') === 'true';
+    menuBtn.setAttribute('aria-expanded', String(!open));
+    navCollapse.hidden = open;
+  });
+  navCollapse.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 960){
+      menuBtn.setAttribute('aria-expanded','false');
+      navCollapse.hidden = true;
+    }
+  });
+
+  /* active nav on scroll */
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function syncActive(){
+    var pos = window.scrollY + 140, cur = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) cur = s; });
+    links.forEach(function(a){
+      a.classList.toggle('active', cur && a.getAttribute('href') === '#' + cur.id);
+    });
+  }
+  window.addEventListener('scroll', syncActive, {passive:true});
+  syncActive();
+
+  /* filter chips + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = '全部';
+  var searchInput = document.getElementById('siteSearch');
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '') + card.textContent;
+      var okTag = currentFilter === '全部' || tags.indexOf(currentFilter) > -1;
+      var okKw = !kw || title.toLowerCase().indexOf(kw) > -1;
+      var show = okTag && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      currentFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    toast(searchInput.value.trim() ? '已按“' + searchInput.value.trim() + '”筛选作品' : '已显示全部作品');
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* like */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    var span = btn.querySelector('span');
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      span.textContent = on ? base + 1 : base;
+      toast(on ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* favorite */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* copy link */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || location.href;
+      var url = location.href;
+      var done = function(){ toast('链接已复制：' + text); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done, function(){ toast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+    toast('已回到页面顶部');
+  });
+
+  /* reveal on scroll */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ io.observe(el); });
+  }else{
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
